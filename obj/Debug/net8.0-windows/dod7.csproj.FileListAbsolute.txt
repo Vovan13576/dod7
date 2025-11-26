@@ -1,0 +1,16 @@
+C:\3 курс\1 семестр\Hio\dod7\bin\Debug\net8.0-windows\dod7.exe
+C:\3 курс\1 семестр\Hio\dod7\bin\Debug\net8.0-windows\dod7.deps.json
+C:\3 курс\1 семестр\Hio\dod7\bin\Debug\net8.0-windows\dod7.runtimeconfig.json
+C:\3 курс\1 семестр\Hio\dod7\bin\Debug\net8.0-windows\dod7.dll
+C:\3 курс\1 семестр\Hio\dod7\bin\Debug\net8.0-windows\dod7.pdb
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\OOP_Demo_Custom.Form1.resources
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.csproj.GenerateResource.cache
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.GeneratedMSBuildEditorConfig.editorconfig
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.AssemblyInfoInputs.cache
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.AssemblyInfo.cs
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.csproj.CoreCompileInputs.cache
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.dll
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\refint\dod7.dll
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.pdb
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\dod7.genruntimeconfig.cache
+C:\3 курс\1 семестр\Hio\dod7\obj\Debug\net8.0-windows\ref\dod7.dll
